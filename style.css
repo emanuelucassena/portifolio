@@ -1,0 +1,58 @@
+/* Reset básico: remove margens e espaçamentos padrões do navegador */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo do cabeçalho */
+#cabecalho{
+    background-color: #13678A;   /* Cor de fundo (azul) */
+    margin: auto;                /* Centraliza horizontalmente */
+    text-align: center;          /* Centraliza o texto dentro */
+    padding: 20px;               /* Espaçamento interno */
+    width: 600px;                /* Largura fixa */
+    border-radius: 20px;         /* Cantos arredondados */
+    box-shadow: 5px 5px black;   /* Sombra para dar destaque */
+}
+
+/* Estilo geral do corpo da página */
+body{
+    background-color: #012030;   /* Cor de fundo (azul escuro) */
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; /* Fonte */
+    color: black;                /* Cor do texto */
+}
+
+/* Título principal */
+h1{
+    color: white; /* Texto branco no título */
+}
+
+/* Imagem do perfil */
+img{
+    width: 100px;         /* Tamanho fixo */
+    border-radius: 50%;   /* Deixa a imagem redonda */
+}
+
+/* Classe "centralizar" usada em várias divs */
+.centralizar{
+    font-size: large;            /* Tamanho da fonte maior */
+    margin: auto;                /* Centraliza horizontalmente */
+    text-align: center;          /* Centraliza o conteúdo */
+    margin-top: 30px;            /* Espaço acima */
+    margin-bottom: 30px;         /* Espaço abaixo */
+    width: 600px;                /* Largura fixa */
+    padding: 20px;               /* Espaçamento interno */
+    background-color: white;     /* Fundo branco */
+    border-radius: 50px;         /* Cantos bem arredondados */
+}
+
+/* Remove os marcadores (bolinhas/números) de listas ul e ol */
+ul,ol{
+    list-style: none;
+    padding: 0;
+}
+
+/* Links da seção de contatos */
+#contatos a{
+    color: black; /* Cor preta nos links */
+}
