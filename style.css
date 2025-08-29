@@ -33,6 +33,10 @@ img{
     border-radius: 50%;   /* Deixa a imagem redonda */
 }
 
+img:hover{
+    width: 180px;
+}
+
 /* Classe "centralizar" usada em várias divs */
 .centralizar{
     font-size: large;            /* Tamanho da fonte maior */
@@ -43,7 +47,12 @@ img{
     width: 600px;                /* Largura fixa */
     padding: 20px;               /* Espaçamento interno */
     background-color: white;     /* Fundo branco */
-    border-radius: 50px;         /* Cantos bem arredondados */
+    border-radius: 50px;        /* Cantos bem arredondados */
+    transition: 0.5s;
+}
+
+.centralizar:hover{
+    width: 700px;
 }
 
 /* Remove os marcadores (bolinhas/números) de listas ul e ol */
@@ -53,6 +62,6 @@ ul,ol{
 }
 
 /* Links da seção de contatos */
-#contatos a{
+#contatos a:hover{
     color: black; /* Cor preta nos links */
 }
